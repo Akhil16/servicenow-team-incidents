@@ -1,0 +1,31 @@
+{
+  "name": "servicenow-team-incidents",
+  "displayName": "ServiceNow Team Incidents",
+  "description": "Lists ServiceNow incidents for the signed-in user's team using browser SSO and read-only REST API calls.",
+  "version": "0.1.0",
+  "publisher": "Akhil",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Akhil16/servicenow-team-incidents.git"
+  },
+  "engines": { "vscode": "^1.101.0" },
+  "categories": ["AI", "Other"],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "chatAgents": [{ "path": "./agents/ServiceNow-Team-Incidents.agent.md" }],
+    "mcpServerDefinitionProviders": [{ "id": "chromeDevTools", "label": "Chrome DevTools" }]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "npm run compile && vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/vscode": "^1.101.0",
+    "typescript": "^5.9.2",
+    "@vscode/vsce": "^3.6.2"
+  }
+}
